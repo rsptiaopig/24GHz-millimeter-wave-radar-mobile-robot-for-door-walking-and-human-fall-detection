@@ -1,4 +1,4 @@
-# 24G Radar Point Cloud Fall Detection
+# 24GHz millimeter-wave radar mobile robot for door-walking and human fall detection
 
 基于 24G 雷达点云的 ROI 质心显示与人体跌倒检测程序。
 
